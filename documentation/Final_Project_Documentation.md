@@ -2,7 +2,6 @@
 **Course:** Basics of Programming II  
 **Course ID:** ALf1  
 **Student Name:** Tőkey Bálint Ábel 
-**Neptun Code:** CHL30J  
 **Lab Group ID:** PE08D 
 **Lab Instructor:** Vaitkus Márton  
 **Project Title:** Order Book and Matching Engine Simulation 
