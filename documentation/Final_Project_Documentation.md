@@ -1,13 +1,13 @@
 # Final Project Documentation
 **Course:** Basics of Programming II  
-**Course ID:** [Check in Neptun]  
-**Student Name:** [Your Name]  
-**Neptun Code:** [Your Neptun Code]  
-**Lab Group ID:** [Your Lab Group ID]  
-**Lab Instructor:** Dr. Dmitriy Dunaev (or [Your Lab Instructor's Name])  
-**Project Title:** C++ Order Book and Matching Engine Simulation  
+**Course ID:** ALf1  
+**Student Name:** Tőkey Bálint Ábel 
+**Neptun Code:** CHL30J  
+**Lab Group ID:** PE08D 
+**Lab Instructor:** Vaitkus Márton  
+**Project Title:** Order Book and Matching Engine Simulation 
 **Project Type:** Final Project  
-**Submission Date:** [Submission Date]  
+**Submission Date:** 2026.05.24.  
 
 ---
 
